@@ -1,5 +1,5 @@
 transformers>=5.24.1
-cryptography>=50.0.1
+cryptography>=51.0.1
 pillow>=13.0.0
 weaviate-client>=4.25.0
 python-dotenv>=1.2.4
