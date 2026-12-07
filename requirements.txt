@@ -1,4 +1,4 @@
-transformers>=5.24.1
+transformers>=5.26.0
 cryptography>=50.0.1
 pillow>=13.0.0
 weaviate-client>=4.25.0
