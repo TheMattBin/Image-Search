@@ -8,4 +8,4 @@ fastapi>=0.165.1
 uvicorn>=0.56.0
 python-multipart>=0.0.34
 flickrapi>=2.4.0
-tqdm>=4.70.1
+tqdm>=4.70.2
